@@ -18,7 +18,7 @@ https://ダフティ.ssh.surf/music/Joji/Chloe%20Burbank%20Vol.%201/05%20WORLD$T
 1. Start creating a new paste (can be unlisted, but should not be private)
 1. Paste `#EXTM3U` into the document, press Enter
 1. Paste `#PLAYLIST:` into the document - type a name for your playlist, then press Enter
-1. In the media_player, find a song that you would like in the playlist - right click it, then click "Copy Link"/"Copy Link Address"
+1. In the media_player, find a song that you would like in the playlist - right click it, then click `Copy Link`/`Copy Link Address`
 1. Paste this into the Pastebin document, then press Enter
 1. Repeat these 2 previous steps until all songs have been added
 1. Save your Paste, then open it - the code for this paste will be after `https://pastebin.com/` in the URL. For example, the URL of `https://pastebin.com/ntNBc5E2` has a code of `ntNBc5E2`
