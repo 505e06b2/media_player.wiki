@@ -12,14 +12,14 @@ If you're new to query parameters, the site will automatically start placing the
 - repeat
 - folder
 
-### Theming [see Themes for more info](https://github.com/505e06b2/media_player/wiki/Themes)
+### Theming ([see Themes for more info](https://github.com/505e06b2/media_player/wiki/Themes))
 These will not be added automatically to your URL and must be manually added  
 Named web colours, rgb() and #ffffff hex values are valid for these parameters. For hex values, replace the hash (#) with %23
 - fgcolour=rgb(255,0,0)
 - bgcolour=red
 - dockcolour=%23ff0000
 
-### Playlists [see Playlists for more info](https://github.com/505e06b2/media_player/wiki/Playlists)
+### Playlists ([see Playlists for more info](https://github.com/505e06b2/media_player/wiki/Playlists))
 This will not be added automatically to your URL and must be manually added  
 Pastebin paste codes are valid for this parameter, this parameter can be added multiple times to add more playlists, or you can use %00 to delimit multiple codes in one parameter
 - playlist=LhgTByqc&playlist=ntNBc5E2
