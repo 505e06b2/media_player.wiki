@@ -6,8 +6,8 @@
 ### Creating your own Themes
 1. Open up the site
 1. Press F12 to open the DevTools (you may have to open the 3 dot menu > More Tools > Developer Tools)
-1. Open the Elements tab, then select the Body element - if they exist, remove all element styles (like in the image below)
+1. Open the Elements tab, then select the Body element - if they exist, remove all element styles (like in the image below)  
 ![Remove element styles](https://user-images.githubusercontent.com/20495854/166066592-672e2bd7-73ce-4e89-81a7-e7b9650df37c.png)
-1. Select the HTML element, feel free to alter each/any colour values - most browsers open a colour picker if the small block appears to the left of the colour value
+1. Select the HTML element, feel free to alter each/any colour values - most browsers open a colour picker if the small block appears to the left of the colour value  
 ![Alter colour scheme](https://user-images.githubusercontent.com/20495854/166066668-a014693f-95d5-4c97-9bc9-a28c78dca4db.png)
 1. Copy your theme colour values and place them into your URL via the [Query Parameters](https://github.com/505e06b2/media_player/wiki/Query-Parameters)
