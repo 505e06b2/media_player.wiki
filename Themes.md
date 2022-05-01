@@ -1,7 +1,16 @@
 ### Example Themes
-- [Royal Blue](https://xn--dckxcsa3d.ssh.surf/?fgcolour=royalblue&dockcolour=midnightblue) `&fgcolour=royalblue&dockcolour=midnightblue`
-- [Amber](https://xn--dckxcsa3d.ssh.surf/?fgcolour=%23ffbf00&dockcolour=%234e3b00) `&fgcolour=%23ffbf00&dockcolour=%234e3b00`
+- [Royal Blue](https://xn--dckxcsa3d.ssh.surf/?fgcolour=royalblue&dockcolour=midnightblue) `&fgcolour=royalblue&dockcolour=midnightblue`  
+<img src="https://user-images.githubusercontent.com/20495854/166127623-93af7cdc-4981-4f10-97b1-ab580f2c448e.png" width="500px">  
+<hr/>
+
+- [Amber](https://xn--dckxcsa3d.ssh.surf/?fgcolour=%23ffbf00&dockcolour=%234e3b00) `&fgcolour=%23ffbf00&dockcolour=%234e3b00`  
+<img src="https://user-images.githubusercontent.com/20495854/166127635-91ad9c7b-0df0-427e-a76f-ba1ee368d0de.png" width="500px">
+<hr/>
+
 - [Ice Blue](https://xn--dckxcsa3d.ssh.surf/?fgcolour=%2380bfc0&dockcolour=%231c716a) `&fgcolour=%2380bfc0&dockcolour=%231c716a`
+<img src="https://user-images.githubusercontent.com/20495854/166127691-d88f3bba-49b8-4c57-983b-4a903e3d52b0.png" width="500px">
+<hr/>
+
 
 ### Creating your own Themes
 1. Open up the site
