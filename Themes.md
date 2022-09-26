@@ -11,7 +11,7 @@
 <img src="https://user-images.githubusercontent.com/20495854/166127691-d88f3bba-49b8-4c57-983b-4a903e3d52b0.png" width="500px">
 <hr/>
 
-- [Amethyst](https://xn--dckxcsa3d.ssh.surf/?fgcolour=%23c12eff&dockcolour=%23361530)
+- [Amethyst](https://xn--dckxcsa3d.ssh.surf/?fgcolour=%23c12eff&dockcolour=%23361530) `&fgcolour=%23c12eff&dockcolour=%23361530`
 <img src="https://user-images.githubusercontent.com/20495854/166329603-73aeefcc-465b-4a80-bffc-f91f5f71884a.png" width="500px">
 <hr/>
 
